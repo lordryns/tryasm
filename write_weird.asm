@@ -1,6 +1,6 @@
 ; when i initially wrote this script
 ; i assumed it was working but turns out 
-; it just looks like it works, but its basically just operating on ductape and denial 
+; it just looks like it works, but it was basically just operating on ductape and denial 
 section .data
     prompt db "Enter name: "
     res db "" ; apparently this section is only for static data and so this was a terrible mistake
